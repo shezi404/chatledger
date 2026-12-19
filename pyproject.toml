@@ -1,0 +1,17 @@
+[project]
+name = "chatledger"
+version = "1.0.0"
+description = "Local-first WhatsApp order and udhaar (credit) tracker for small shops and online sellers"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Shahzad Ahmad Khan" }]
+dependencies = ["flet==0.28.3", "fastapi==0.115.6"]
+
+[tool.flet]
+org = "com.chatledger"
+product = "ChatLedger"
+description = "WhatsApp order and udhaar tracker that keeps records on your own device"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
